@@ -16,9 +16,6 @@ data/
 *.npy
 
 # Figures and Results (optional, commonly ignored to prevent repo bloat)
-results/
-*.png
-*.json
 .idea/
 .vscode/
 .DS_Store

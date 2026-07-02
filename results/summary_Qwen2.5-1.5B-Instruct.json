@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "num_layers": 29,
+  "best_layer": 15,
+  "best_layer_ratio": 0.5357142857142857,
+  "best_auc": 0.784,
+  "best_acc": null,
+  "baseline_entropy_auc": 0.738,
+  "baseline_neglogprob_auc": 0.694,
+  "baseline_combined_auc": 0.743,
+  "n_samples": 3000,
+  "hallucination_rate": null
+}
