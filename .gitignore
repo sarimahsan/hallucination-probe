@@ -1,0 +1,24 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Data and Artifacts (ignore extracted hidden states)
+data/
+*.npz
+*.npy
+
+# Figures and Results (optional, commonly ignored to prevent repo bloat)
+results/
+*.png
+*.json
+.idea/
+.vscode/
+.DS_Store
